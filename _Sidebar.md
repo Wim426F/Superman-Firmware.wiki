@@ -22,7 +22,7 @@
 - [[Building from Source]]
 - [[OTA Updates]]
 - [[Web Interface and Configuration]]
-- [[CAN Bus Reference]]
+- [[CAN-bus Reference]]
 - [[Parameters Reference]]
 
 **Support**
