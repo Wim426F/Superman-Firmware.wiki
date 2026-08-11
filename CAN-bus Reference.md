@@ -3,6 +3,7 @@
 - Bus speed: 500 kbit/s
 - ID format: standard, 11-bit
 - Topology: single bus shared by controller, compressor and external equipment
+- CANopen node ID: 50
 
 ## Overview of IDs
 
@@ -44,9 +45,7 @@ in this case it is recommended to use a dedicated CAN-bus for Superman.
 
 ---
 
-## `0x6E0`: Requests and temperatures (RX, 6 bytes)
-
-Processed only when parameter `canio` is set to `CAN_IO`.
+## `0x6E0`: Requests and temperatures (RX, 6 bytes, 500 ms)
 
 | Byte | Signal | Unit | Encoding |
 |------|--------------------------|------|----------------------|

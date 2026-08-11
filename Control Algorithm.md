@@ -84,9 +84,9 @@ By always reaching for the hottest source or coldest sink, the controller minimi
 
 Once the algorithm has picked a source and a sink, the manifold has to actually route the heat. That happens in two coordinated layers:
 
-- [[Octovalve Position Mapping]] — the **coolant side**: which loops are connected, and how.
-- [[Refrigerant Valve Settings]] — the **refrigerant side**: how the expansion valves and solenoid are set.
+- [[Coolant Manifold]] — the **coolant side**: which loops are connected to each other.
+- [[Refrigerant Manifold]] — the **refrigerant side**: how the expansion valves are set
 
 ---
 
-⬅️ Back: [[How the Tesla Heat Pump Works]] · Next: [[Octovalve Position Mapping]], then [[Hardware Overview]]
+⬅️ Back: [[How the Tesla Heat Pump Works]] · Next: [[Coolant Manifold]]

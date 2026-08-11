@@ -4,8 +4,8 @@
 - [[Home]]
 - [[How the Tesla Heat Pump Works]]
 - [[Control Algorithm]]
-- [[Octovalve Position Mapping]]
-- [[Refrigerant Valve Settings]]
+- [[Coolant Manifold]]
+- [[Refrigerant Manifold]]
 - [[Glossary]]
 
 **Installation**
@@ -15,7 +15,6 @@
 - [[Inputs and Outputs Reference]]
 - [[Installation - Mechanical and Plumbing]]
 - [[Installation - Electrical and Wiring]]
-- [[Sensor Placement]]
 - [[First Power-On]]
 
 **Additional Information**
