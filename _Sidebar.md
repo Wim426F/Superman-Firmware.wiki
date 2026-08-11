@@ -9,6 +9,7 @@
 - [[Glossary]]
 
 **Installation**
+- [[Parts list]]
 - [[Hardware Overview]]
 - [[Connector and Pinout]]
 - [[Inputs and Outputs Reference]]

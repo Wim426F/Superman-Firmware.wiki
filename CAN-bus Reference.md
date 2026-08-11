@@ -9,12 +9,18 @@
 | ID | Source | Target | Rate | Purpose |
 |------|--------|--------|------|---------|
 | `0x221` | Superman | Compressor | 50 ms | VCFRONT emulation (arbitrated) |
-| `0x227` | Compressor | Superman | 100 ms | Compressor feedback |
-| `0x281` | Superman | Compressor | 100 ms | Compressor command |
+| `0x2A1` | Superman | Compressor | 100 ms | Compressor command |
+| `0x2A6` | Compressor | Superman | 100 ms | Compressor status |
+| `0x2A7` | Compressor | Superman | 100 ms | Compressor feedback |
+| `0x2C7` | Compressor | Superman | 100 ms | Compressor flags and temperatures |
 | `0x2D1` | Superman | Compressor | 100 ms | VCFRONT emulation (arbitrated) |
 | `0x321` | Superman | Compressor | 1 s | VCFRONT emulation (arbitrated) |
+| `0x366` | Compressor | Superman | 2.5 s | Compressor identification |
 | `0x3A1` | Superman | Compressor | 100 ms | VCFRONT emulation (arbitrated) |
 | `0x545` | Superman | Compressor | 50 ms | VCFRONT emulation (arbitrated) |
+| `0x607` | Superman | Compressor | on demand | Compressor UDS request |
+| `0x617` | Compressor | Superman | on demand | Compressor UDS response |
+| `0x634` | Compressor | Superman | at power up | Compressor boot announce |
 | `0x6E0` | Your ECU | Superman | 100 ms | Requests + system temperatures |
 | `0x6E1` | Superman | Any listener | 100 ms | Superman status |
 | `0x6E2-0x6E7` | reserved | reserved | reserved | This range is reserved by superman for future use |
@@ -23,7 +29,7 @@
 
 ## Reserved IDs (compressor traffic)
 
-`0x227` and `0x281` carry compressor feedback and commands. `0x221`, `0x2D1`, `0x321`, `0x3A1` and `0x545` are Tesla vehicle messages required by the compressor; it will not run without them.
+`0x2A1` is the compressor command. `0x2A6`, `0x2A7`, `0x2C7`, `0x366` and `0x634` are sent by the compressor. `0x607` and `0x617` are its UDS diagnostic channel. `0x221`, `0x2D1`, `0x321`, `0x3A1` and `0x545` are Tesla vehicle messages required by the compressor.
 
 Other controllers, such as the Tesla PCS charger controller, emulate the same vehicle messages. Two nodes sending one ID causes bus errors, so the five emulated IDs are arbitrated: the controller listens for 1.5 s after boot, then transmits an ID only if it has been silent for more than 500 ms. Transmission stops while another node owns an ID and resumes 500 ms after that node goes silent.
 
@@ -33,7 +39,8 @@ Other controllers, such as the Tesla PCS charger controller, emulate the same ve
 | `emu_active` | Bitmask of IDs currently transmitted: bit0 `0x221`, bit1 `0x2D1`, bit2 `0x321`, bit3 `0x3A1`, bit4 `0x545` |
 
 Set `canemu = 2` if a real VCFRONT or another emulator permanently owns these messages. 
-This may cause the compressor to not work, in this case it is recommended to split the CAN bus into two.
+This may cause the compressor to not work, 
+in this case it is recommended to use a dedicated CAN-bus for Superman.
 
 ---
 
