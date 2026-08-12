@@ -1,7 +1,3 @@
-# Refrigerant Manifold
-
-Refrigerant side valve positions per operating mode. Coolant side routing: [[Octovalve Position Mapping]].
-
 ### Components
 
 | ID | Description | 

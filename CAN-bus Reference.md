@@ -4,6 +4,7 @@
 - ID format: standard, 11-bit
 - Topology: single bus shared by controller, compressor and external equipment
 - CANopen node ID: 50
+- [DBC file](https://github.com/Wim426F/Superman-Firmware/blob/master/Superman-CAN.dbc)
 
 ## Overview of IDs
 

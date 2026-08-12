@@ -12,7 +12,6 @@
 - [[Parts list]]
 - [[Hardware Overview]]
 - [[Connector and Pinout]]
-- [[Inputs and Outputs Reference]]
 - [[Installation - Mechanical and Plumbing]]
 - [[Installation - Electrical and Wiring]]
 - [[First Power-On]]
