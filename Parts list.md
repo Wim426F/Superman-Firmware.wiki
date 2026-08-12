@@ -1,7 +1,7 @@
 To start you need at least:
 
-- Superman controller
-- Installation kit
+- [Superman controller](https://www.wimboone.com/shop/p/tesla-superman-heat-pump-controller)
+- [Installation kit](https://www.wimboone.com/shop/p/tesla-superman-heat-pump-controller)
 - Tesla AC compressor
 - Tesla Supermanifold
 - AC lines
@@ -20,6 +20,9 @@ If possible try to source the entire assembly from one vehicle.
 | Model Y 2020 B | 1547595-02-H | 41CC: 1501256-98-M or -99-M | 1807392-50-B | 1807596-50-B | 1494714-20-J |
 | Model Y 2025 | 1547595-00-H | 41CC: 1501256-98-M or -99-M | 1939283-00-B | 1939282-00-B | 1931359-21-D |
 
+There are mainly two different compressors.
+The 41CC is most common and produced by Denso. The 45CC version is made by Sanden.
+It is unclear which one is best suited and where. Both are supported by the firmware.
 
 You will also need 2 condensors and 1 evaporator for the cabin.
 If your car has an existing cabin evaporator, it is possible to use this. Just need to crimp your own couplings to the AC lines.

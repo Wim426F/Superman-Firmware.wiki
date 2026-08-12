@@ -1,8 +1,5 @@
 # How the Tesla Heat Pump Works
 
-This page explains the physical system the Superman controller drives.
-If a term is unfamiliar, check the [[Glossary]].
-
 ## The big idea: move heat, don't make it
 
 A resistive heater turns 1 kW of electricity into 1 kW of heat. A **heat pump** uses a compressor and refrigerant to *move* heat from one place to another, delivering several kW of heat for each kW of electricity. The Tesla system takes this further: it can move waste heat from the motor, the battery, or the outside air and shuttle it wherever it's needed. That is what the controller manages.

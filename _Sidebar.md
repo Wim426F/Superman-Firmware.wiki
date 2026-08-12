@@ -6,7 +6,6 @@
 - [[Control Algorithm]]
 - [[Coolant Manifold]]
 - [[Refrigerant Manifold]]
-- [[Glossary]]
 
 **Installation**
 - [[Parts list]]

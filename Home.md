@@ -13,11 +13,11 @@ It plugs directly into the existing Supermanifold wiring harness and can be driv
 ## Quick navigation
 
 **Explanation**
+- [[Home]]
 - [[How the Tesla Heat Pump Works]]
 - [[Control Algorithm]]
 - [[Coolant Manifold]]
 - [[Refrigerant Manifold]]
-- [[Glossary]]
 
 **Installation**
 - [[Parts list]]
@@ -25,12 +25,19 @@ It plugs directly into the existing Supermanifold wiring harness and can be driv
 - [[Connector and Pinout]]
 - [[Installation - Mechanical and Plumbing]]
 - [[Installation - Electrical and Wiring]]
+- [[First Power-On]]
 
-**Additional information**
+**Additional Information**
 - [[Updating the Firmware]]
+- [[Building from Source]]
+- [[OTA Updates]]
 - [[Web Interface and Configuration]]
 - [[CAN-bus Reference]]
+- [[Parameters Reference]]
+
+**Support**
 - [[Troubleshooting and FAQ]]
+- [[Contributing]]
 
 ---
 
