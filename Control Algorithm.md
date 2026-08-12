@@ -1,15 +1,15 @@
 # Control Algorithm
 
-This page explains how the controller decides what to do.
-The whole system runs on one core idea: for any demand, pick the most efficient source or sink available, measured by temperature difference (ΔT).
+The supermanifold runs on one core idea. For any demand, find the most efficient source and sink available, and route the heat between those.
 
-## The core principle
+
+## The core idea
 
 Every heating or cooling job is a choice between several options. The controller scores each option by its ΔT and picks the best one.
 
 ### For heating demands (e.g. cabin or battery heating)
 
-- **Objective:** select the most efficient **heat source** available.
+- **Objective:** select the most efficient heat source available.
 - **Key metric:** `ΔT = target_temp − source_temp`
 - **Selection:** choose the **hottest** available source — the one with the *smallest* ΔT. A hotter source means less work to reach the target, so less energy used.
 - **Available sources:**
@@ -20,9 +20,9 @@ Every heating or cooling job is a choice between several options. The controller
 
 ### For cooling demands (e.g. powertrain, battery, or cabin cooling)
 
-- **Objective:** select the most efficient **heat sink** available.
+- **Objective:** select the most efficient heat sink available.
 - **Key metric:** `ΔT = target_temp − sink_temp`
-- **Selection:** choose the **coldest** available sink — the one with the *largest* ΔT. A colder sink rejects heat more efficiently.
+- **Selection:** choose the coldest available sink — the one with the *largest* ΔT. A colder sink rejects heat more efficiently.
 - **Available sinks:**
   - **Battery** — available if it isn't too hot.
   - **Ambient** — always available.
@@ -70,9 +70,10 @@ A source or sink is only chosen if it's actually usable:
 - The **battery** can be a source only if it isn't too cold, and a sink only if it isn't too hot. This makes sure the battery is never outside its working limits.
 - **Powertrain**, **ambient**, and **recirculation** are treated as always available.
 
-Conflicting requirements are resolved by choosing the highest priority one.
+If there are multiple requirements at the same time, the software will order them based on priority.
 These are in the following order: Cabin->Battery->Powertrain.
-E.g. when cabin demands 5kW cooling and battery needs 10kW cooling, but system has 8kW capacity, cabin will get 5kW and battery 3kW.
+For example when the cabin demands 5kW cooling and battery needs 10kW cooling, but the system only has 8kW capacity.
+The cabin will get 5kW and the battery the remaining 3kW.
 
 **Disclaimer:** Overheating of the system can still happen, even with the system working at full capacity. It is up to the user to derate power accordingly.
 

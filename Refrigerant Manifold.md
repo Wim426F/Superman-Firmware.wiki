@@ -38,4 +38,4 @@ The COP in this mode is exactly 1, as it turns all the electrical energy of the 
 ![Refrigerant circuit schematic](https://raw.githubusercontent.com/Wim426F/Superman-Firmware/master/Schematics/schematic-refrigerant.svg)
 
 
-⬅️ Back: [[Octovalve Position Mapping]]
+⬅️ Back: [[Coolant Manifold]]

@@ -25,4 +25,15 @@
 | +12V POWER | constant 12V supply |
 | GND | power ground |
 
+## High voltage connectors
+
+> [!WARNING]
+> **High voltage**
+> Isolate the high voltage system before you work on these connectors.
+
+![High voltage connector pinout](https://raw.githubusercontent.com/Wim426F/Superman-Firmware/master/Schematics/HV_connector_pinout.png)
+
+![Compressor high voltage pinout](https://raw.githubusercontent.com/Wim426F/Superman-Firmware/master/Schematics/HV_compressor_pinout.png)
+
+
 ⬅️ Back: [[Hardware Overview]]
