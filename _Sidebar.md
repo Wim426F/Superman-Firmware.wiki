@@ -18,11 +18,6 @@
 **Additional Information**
 - [[Updating the Firmware]]
 - [[Building from Source]]
-- [[OTA Updates]]
 - [[Web Interface and Configuration]]
 - [[CAN-bus Reference]]
-- [[Parameters Reference]]
-
-**Support**
-- [[Troubleshooting and FAQ]]
-- [[Contributing]]
+- [Openinverter Forum](https://openinverter.org/forum/viewtopic.php?p=73917)
