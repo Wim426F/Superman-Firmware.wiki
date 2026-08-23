@@ -3,8 +3,8 @@
 > [!WARNING]
 > **Refrigerant pressure**
 > The refrigerant side is a pressurised system. A certified technician with
-> recovery equipment must open or charge it. EU F-gas and US EPA 609 rules
-> apply. Do not vent refrigerant to atmosphere.
+> recovery equipment must open or charge it.
+> Do not vent refrigerant to atmosphere.
 
 > [!WARNING]
 > **High voltage**
@@ -60,11 +60,6 @@ There are two methods to heat the cabin.
 3. Check the coolant level.
 
 ## 5. Charge the refrigerant
-
-> [!WARNING]
-> **Certified technician**
-> A certified technician must do this step. EU F-gas and US EPA 609 rules apply.
-
 > [!CAUTION]
 > **Oil type**
 > Select the refrigerant oil for the compressor type. Never mix different types of air conditioning system oil.

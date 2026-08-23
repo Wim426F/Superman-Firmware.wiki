@@ -10,7 +10,6 @@
 **Installation**
 - [[Parts list]]
 - [[Hardware Overview]]
-- [[Connector and Pinout]]
 - [[Installation - Mechanical and Plumbing]]
 - [[Installation - Electrical and Wiring]]
 - [[First Power-On]]

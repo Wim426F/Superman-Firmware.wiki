@@ -22,7 +22,6 @@ It plugs directly into the existing Supermanifold wiring harness and can be driv
 **Installation**
 - [[Parts list]]
 - [[Hardware Overview]]
-- [[Connector and Pinout]]
 - [[Installation - Mechanical and Plumbing]]
 - [[Installation - Electrical and Wiring]]
 - [[First Power-On]]
