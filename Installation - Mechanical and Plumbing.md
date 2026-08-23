@@ -55,7 +55,7 @@ There are two methods to heat the cabin.
 ## 4. Fill and bleed the coolant
 
 1. Fill the coolant system. Use G-48 coolant only.
-2. Bleed the coolant system by pulling a vacuum on the fill cap.
+2. Bleed the coolant system by pulling a vacuum on the fill cap. [Buy vacuum adapter for reservoir](https://nl.aliexpress.com/item/1005005992308656.html?spm=a2g0o.productlist.main.2.fb94fNXofNXovX&algo_pvid=980f0fc7-503a-46f5-b291-f41ab84a27f8&algo_exp_id=980f0fc7-503a-46f5-b291-f41ab84a27f8-1&pdp_ext_f=%7B%22order%22%3A%2246%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%2117.52%2114.89%21%21%2120.00%2117.00%21%40210381f017874836389275014e0f89%2112000035212336738%21sea%21NL%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3Ace8f08e6%3Bm03_new_user%3A-29895&curPageLogUid=YRLa5o80MNmS&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005992308656%7C_p_origin_prod%3A)
 3. Run the waterpumps to purge remaining air. See [[First Power On]] how to run the waterpumps.
 3. Check the coolant level.
 
