@@ -47,23 +47,22 @@ flowchart TD
     J --> K
 ```
 
-## Worked examples
 
-### Heating the cabin
+### Example: Heating the cabin
 
 - **Sources:** Powertrain (30 °C), Battery (15 °C, if available), Ambient (5 °C).
 - **Target:** Cabin at 20 °C.
 - **ΔT:** Powertrain = 20 − 30 = **−10 °C**, Battery = 20 − 15 = 5 °C, Ambient = 20 − 5 = 15 °C.
 - **Choice:** **Powertrain** — smallest ΔT (−10 °C), the hottest source. The motor is already hotter than the cabin target, so its heat is nearly free to use.
 
-### Cooling the powertrain
+### Example: Cooling the powertrain
 
 - **Sinks:** Battery (10 °C, if available), Ambient (25 °C).
 - **Target:** Powertrain at 35 °C.
 - **ΔT:** Battery = 35 − 10 = **25 °C**, Ambient = 35 − 25 = 10 °C.
 - **Choice:** **Battery** — largest ΔT (25 °C), the coldest sink. Dumping heat into the cool battery mass rejects it more effectively than the warm outside air.
 
-## Availability rules
+### Availability rules
 
 A source or sink is only chosen if it's actually usable:
 
@@ -75,18 +74,25 @@ These are in the following order: Cabin->Battery->Powertrain.
 For example when the cabin demands 5kW cooling and battery needs 10kW cooling, but the system only has 8kW capacity.
 The cabin will get 5kW and the battery the remaining 3kW.
 
-**Disclaimer:** Overheating of the system can still happen, even with the system working at full capacity. It is up to the user to derate power accordingly.
+> **Disclaimer:** 
+> Overheating of the system can still happen, even with the system working at full capacity. It is up to the user to derate power draw accordingly.
 
-## Why efficiency-first matters
-
-By always reaching for the hottest source or coldest sink, the controller minimises compressor work. This is what gives the Tesla system its efficiency edge over a simple resistive heater or a fixed A/C setup. When even the hottest source drops below working temperature of the heatpump (e.g. -30 °C), it falls back to **recirculation** at COP = 1 so you still get heat, just less efficiently.
-
-## How the choice is physically delivered
 
 Once the algorithm has picked a source and a sink, the manifold has to actually route the heat. That happens in two coordinated layers:
 
-- [[Coolant Manifold]] — the **coolant side**: which loops are connected to each other.
-- [[Refrigerant Manifold]] — the **refrigerant side**: how the expansion valves are set
+- [[Coolant Manifold]]
+- [[Refrigerant Manifold]]
+
+## Refrigerant control
+
+Two control loops act on the refrigerant cycle. One moves a valve, the other drives the compressor. The loops run together. The valve fixes the temperature for the current flow. The compressor changes the flow when the valve alone is not enough.
+
+- **Inner loop, the expansion valve (EXV).** The EXV is the restriction. A narrower opening lowers the pressure on the cold side, which lowers the temperature there. The loop drives that temperature to the setpoint. In cooling it watches the compressor inlet. In heating it watches the compressor outlet.
+- **Outer loop, the compressor.** Compressor duty sets how much refrigerant flows, and so sets the total heating or cooling capacity. The outer loop reads the valve position. If the valve is nearly closed and the temperature is still above the setpoint, it raises duty. If the valve is nearly open and the temperature is still below, it lowers duty.
+
+The controller starts at a high compressor duty, then lowers the duty step by step to the minimum that holds the setpoint. That minimum is the most efficient point: the least compressor work that keeps the temperature on target.
+
+See [refrigerant control](https://github.com/Wim426F/Superman-Firmware/blob/master/Refrigerant_control.md) for the full loop logic, all the constants, and the start-up and idle behavior.
 
 ---
 
