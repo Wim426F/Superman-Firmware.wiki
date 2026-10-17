@@ -28,8 +28,8 @@ The 48-pin CMC connector carries the supply and the interface signals to the con
 | TEMP AMB | ambient air temperature sensor |
 | SENS GND | temperature sensor ground |
 | COOL CABIN | digital input to cool cabin (both sides) |
-| HEAT CAB L | digital input to enable heating on right side of cabin |
-| HEAT CAB R | digital input to enable heating on left side of cabin |
+| HEAT CAB L | digital input to enable heating on left side of cabin |
+| HEAT CAB R | digital input to enable heating on right side of cabin |
 | PRE HEAT | digital input to enable pre-heating of cabin or battery|
 | CAN LOW | CAN-bus low |
 | CAN HIGH | CAN-bus high |
